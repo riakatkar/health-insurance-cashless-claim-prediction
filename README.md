@@ -80,4 +80,4 @@ The CSV was supplied for this case study and is included in the local ZIP so the
 - Compare predictions against explicit policy-rule baselines.
 - Add residual diagnostics and subgroup error analysis.
 - Add SHAP only after the baseline pipeline is stable.
-- Add unit tests for feature engineering and inference schema.
+- Add unit tests for feature engineering and inference schema
